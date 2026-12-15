@@ -333,7 +333,14 @@
       "notified": [
         "start_30m"
       ]
+    },
+    "p:9813:0": {
+      "title": "「GRANBLUE FANTASY: Relink」連動キャンペーン開催のお知らせ",
+      "url": "https://granbluefantasy.com/ja/news/9813/",
+      "start": "2026-12-07T00:00:00+09:00",
+      "end": "2027-01-18T23:59:00+09:00",
+      "notified": []
     }
   },
-  "daily_sent": "2026-12-14"
+  "daily_sent": "2026-12-16"
 }
